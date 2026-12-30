@@ -1,0 +1,14 @@
+name = "metaban"
+defaultTargets = ["MetaBan"]
+
+[leanOptions]
+maxHeartbeats = 400000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "MetaBan"
+globs = ["MetaBan.+"]
