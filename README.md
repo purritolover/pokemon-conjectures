@@ -12,7 +12,7 @@ Maths questions inspired by competitive Pokémon, with proofs. August Norman and
 
 There are also some [charts of what happened when Chien-Pao was banned](charts/) from Gen 9 OU, made from Smogon's public stats. Those are data, not proofs.
 
-There is also a [comparison of skill in chess and VGC](charts/chess-vs-vgc/). August guessed that one game of chess is worth a best of three in VGC. The data suggests chess is worth a bit more, but it compares two groups of players as well as two games, so it doesn't settle the question.
+There is also a [comparison of skill in chess and VGC](charts/chess-vs-vgc/). August guessed that one game of chess is worth a best of three in VGC. For one rapid game between players in the same event, which is the case August had in mind, the data fits the guess. Other comparisons, such as strong players only, put one chess game at anywhere from best of 5 to best of 17. All of this compares two groups of players as well as two games, so it doesn't settle the question.
 
 ## A little more detail
 
