@@ -1,0 +1,295 @@
+month,format,rating_cutoff,kingambit_usage_pct,pokemon_filling_half_of_slots,most_used,most_used_usage_pct
+2022-11,gen9ou,1500,10.8,20,Gholdengo,24.3
+2022-12,gen9ou,1500,10.8,16,Gholdengo,33.2
+2023-01,gen9ou,1500,12.2,17,Great Tusk,35.8
+2023-02,gen9ou,1500,17.5,17,Great Tusk,41.5
+2023-03,gen9ou,1500,22.5,15,Great Tusk,45.7
+2023-04,gen9ou,1500,30.1,14,Great Tusk,49.9
+2023-05,gen9ou,1500,27.6,17,Great Tusk,46.7
+2023-06,gen9ou,1500,21.0,20,Great Tusk,37.1
+2023-07,gen9ou,1500,34.6,14,Great Tusk,43.2
+2023-08,gen9ou,1500,35.0,15,Great Tusk,39.6
+2023-09,gen9ou,1500,29.4,22,Great Tusk,33.8
+2023-10,gen9ou,1500,33.3,17,Kingambit,33.3
+2023-11,gen9ou,1500,31.3,17,Great Tusk,36.4
+2023-12,gen9ou,1500,22.5,25,Great Tusk,31.6
+2024-01,gen9ou,1500,25.9,23,Great Tusk,30.1
+2024-02,gen9ou,1500,28.1,21,Great Tusk,28.2
+2024-03,gen9ou,1500,29.1,20,Great Tusk,30.2
+2024-04,gen9ou,1500,29.8,20,Kingambit,29.8
+2024-05,gen9ou,1500,26.4,21,Great Tusk,30.1
+2024-06,gen9ou,1500,25.4,20,Great Tusk,28.1
+2024-07,gen9ou,1500,24.9,21,Great Tusk,28.7
+2024-08,gen9ou,1500,24.6,21,Great Tusk,29.4
+2024-09,gen9ou,1500,22.3,20,Great Tusk,30.9
+2024-10,gen9ou,1500,22.4,20,Great Tusk,33.2
+2024-11,gen9ou,1500,22.8,20,Great Tusk,33.4
+2024-12,gen9ou,1500,22.5,20,Great Tusk,33.3
+2025-01,gen9ou,1500,24.0,20,Great Tusk,32.2
+2025-02,gen9ou,1500,23.8,20,Great Tusk,33.0
+2025-03,gen9ou,1500,24.2,19,Great Tusk,32.2
+2025-04,gen9ou,1500,21.6,20,Great Tusk,33.5
+2025-05,gen9ou,1500,21.3,20,Great Tusk,33.3
+2025-06,gen9ou,1500,21.5,20,Great Tusk,32.6
+2025-07,gen9ou,1500,21.0,21,Great Tusk,32.6
+2025-08,gen9ou,1500,21.6,21,Great Tusk,32.4
+2025-09,gen9ou,1500,21.0,22,Great Tusk,33.1
+2025-10,gen9ou,1500,20.9,21,Great Tusk,32.2
+2025-11,gen9ou,1500,19.8,22,Great Tusk,30.5
+2025-12,gen9ou,1500,20.1,22,Great Tusk,31.0
+2026-01,gen9ou,1500,21.2,22,Great Tusk,33.9
+2026-02,gen9ou,1500,21.7,22,Great Tusk,33.7
+2026-03,gen9ou,1500,21.5,22,Great Tusk,34.0
+2026-04,gen9ou,1500,22.5,22,Great Tusk,32.9
+2026-05,gen9ou,1500,22.7,21,Great Tusk,32.9
+2026-06,gen9ou,1500,21.3,21,Great Tusk,32.5
+2026-07,gen9ou,1500,20.8,21,Great Tusk,30.9
+2026-08,gen9ou,1500,22.6,19,Great Tusk,32.2
+2026-09,gen9ou,1500,22.2,20,Great Tusk,32.2
+2026-10,gen9ou,1500,21.7,20,Great Tusk,32.1
+2026-11,gen9ou,1500,20.5,20,Great Tusk,30.8
+2022-11,gen9ou,1695,15.9,14,Flutter Mane,39.6
+2022-12,gen9ou,1695,17.9,12,Great Tusk,37.9
+2023-01,gen9ou,1695,18.7,13,Great Tusk,53.0
+2023-02,gen9ou,1695,29.6,13,Great Tusk,57.1
+2023-03,gen9ou,1695,39.2,12,Great Tusk,55.7
+2023-04,gen9ou,1695,41.5,12,Great Tusk,56.7
+2023-05,gen9ou,1695,36.2,13,Great Tusk,53.4
+2023-06,gen9ou,1695,30.1,15,Great Tusk,42.1
+2023-07,gen9ou,1695,46.0,12,Great Tusk,46.9
+2023-08,gen9ou,1695,46.8,12,Kingambit,46.8
+2023-09,gen9ou,1695,39.6,18,Kingambit,39.6
+2023-10,gen9ou,1695,40.9,14,Kingambit,40.9
+2023-11,gen9ou,1695,35.9,15,Great Tusk,37.4
+2023-12,gen9ou,1695,29.9,22,Great Tusk,31.3
+2024-01,gen9ou,1695,33.1,20,Kingambit,33.1
+2024-02,gen9ou,1695,35.1,18,Kingambit,35.1
+2024-03,gen9ou,1695,35.8,16,Kingambit,35.8
+2024-04,gen9ou,1695,35.1,17,Kingambit,35.1
+2024-05,gen9ou,1695,33.2,16,Kingambit,33.2
+2024-06,gen9ou,1695,31.4,17,Kingambit,31.4
+2024-07,gen9ou,1695,30.7,17,Kingambit,30.7
+2024-08,gen9ou,1695,31.6,16,Great Tusk,32.3
+2024-09,gen9ou,1695,26.1,16,Great Tusk,34.3
+2024-10,gen9ou,1695,27.9,16,Great Tusk,38.4
+2024-11,gen9ou,1695,27.3,16,Great Tusk,40.6
+2024-12,gen9ou,1695,25.8,17,Great Tusk,39.5
+2025-01,gen9ou,1695,26.0,17,Great Tusk,34.4
+2025-02,gen9ou,1695,25.7,17,Great Tusk,34.2
+2025-03,gen9ou,1695,27.2,16,Great Tusk,34.1
+2025-04,gen9ou,1695,24.1,17,Great Tusk,35.9
+2025-05,gen9ou,1695,24.7,17,Great Tusk,34.2
+2025-06,gen9ou,1695,23.4,17,Great Tusk,33.0
+2025-07,gen9ou,1695,25.4,17,Great Tusk,32.9
+2025-08,gen9ou,1695,26.5,16,Great Tusk,35.0
+2025-09,gen9ou,1695,25.6,17,Great Tusk,37.2
+2025-10,gen9ou,1695,24.8,17,Great Tusk,35.9
+2025-11,gen9ou,1695,23.2,19,Great Tusk,30.6
+2025-12,gen9ou,1695,24.3,18,Great Tusk,31.5
+2026-01,gen9ou,1695,24.1,18,Great Tusk,34.6
+2026-02,gen9ou,1695,24.9,18,Great Tusk,35.5
+2026-03,gen9ou,1695,25.1,18,Great Tusk,35.7
+2026-04,gen9ou,1695,24.8,17,Great Tusk,34.3
+2026-05,gen9ou,1695,24.7,17,Great Tusk,34.9
+2026-06,gen9ou,1695,23.9,18,Great Tusk,32.8
+2026-07,gen9ou,1695,25.1,18,Great Tusk,32.2
+2026-08,gen9ou,1695,28.5,16,Great Tusk,33.9
+2026-09,gen9ou,1695,30.7,17,Great Tusk,33.1
+2026-10,gen9ou,1695,26.9,17,Great Tusk,32.8
+2026-11,gen9ou,1695,24.0,17,Great Tusk,30.5
+2022-11,gen9ou,1825,14.3,13,Flutter Mane,40.1
+2022-12,gen9ou,1825,16.4,11,Gholdengo,44.3
+2023-01,gen9ou,1825,23.4,13,Great Tusk,52.6
+2023-02,gen9ou,1825,32.0,12,Great Tusk,54.7
+2023-03,gen9ou,1825,44.7,12,Great Tusk,57.6
+2023-04,gen9ou,1825,45.7,11,Great Tusk,56.7
+2023-05,gen9ou,1825,35.3,14,Great Tusk,47.3
+2023-06,gen9ou,1825,35.1,14,Great Tusk,43.7
+2023-07,gen9ou,1825,50.2,11,Great Tusk,50.5
+2023-08,gen9ou,1825,48.6,11,Kingambit,48.6
+2023-09,gen9ou,1825,44.3,16,Kingambit,44.3
+2023-10,gen9ou,1825,42.1,14,Kingambit,42.1
+2023-11,gen9ou,1825,35.0,15,Great Tusk,37.0
+2023-12,gen9ou,1825,34.4,21,Kingambit,34.4
+2024-01,gen9ou,1825,36.7,19,Kingambit,36.7
+2024-02,gen9ou,1825,38.1,16,Kingambit,38.1
+2024-03,gen9ou,1825,37.6,16,Kingambit,37.6
+2024-04,gen9ou,1825,36.7,16,Kingambit,36.7
+2024-05,gen9ou,1825,37.2,15,Kingambit,37.2
+2024-06,gen9ou,1825,31.7,16,Kingambit,31.7
+2024-07,gen9ou,1825,34.6,15,Kingambit,34.6
+2024-08,gen9ou,1825,34.5,14,Kingambit,34.5
+2024-09,gen9ou,1825,27.3,16,Great Tusk,30.1
+2024-10,gen9ou,1825,34.6,15,Great Tusk,40.3
+2024-11,gen9ou,1825,31.5,14,Great Tusk,38.4
+2024-12,gen9ou,1825,26.0,16,Great Tusk,40.1
+2025-01,gen9ou,1825,24.4,16,Great Tusk,30.3
+2025-02,gen9ou,1825,21.3,17,Gliscor,31.1
+2025-03,gen9ou,1825,25.0,16,Great Tusk,32.0
+2025-04,gen9ou,1825,20.7,16,Great Tusk,33.6
+2025-05,gen9ou,1825,25.1,15,Great Tusk,28.4
+2025-06,gen9ou,1825,23.3,16,Great Tusk,30.5
+2025-07,gen9ou,1825,25.5,16,Great Tusk,32.4
+2025-08,gen9ou,1825,27.6,15,Great Tusk,34.9
+2025-09,gen9ou,1825,25.3,16,Great Tusk,34.5
+2025-10,gen9ou,1825,26.6,16,Great Tusk,35.3
+2025-11,gen9ou,1825,24.3,17,Great Tusk,29.7
+2025-12,gen9ou,1825,21.3,16,Great Tusk,29.2
+2026-01,gen9ou,1825,23.3,17,Great Tusk,30.5
+2026-02,gen9ou,1825,26.2,17,Great Tusk,32.9
+2026-03,gen9ou,1825,29.9,16,Great Tusk,30.6
+2026-04,gen9ou,1825,25.6,15,Great Tusk,32.0
+2026-05,gen9ou,1825,25.3,16,Great Tusk,33.7
+2026-06,gen9ou,1825,25.8,16,Great Tusk,31.7
+2026-07,gen9ou,1825,23.4,16,Great Tusk,31.1
+2026-08,gen9ou,1825,26.0,16,Great Tusk,34.1
+2026-09,gen9ou,1825,34.3,15,Kingambit,34.3
+2026-10,gen9ou,1825,26.3,17,Great Tusk,30.1
+2026-11,gen9ou,1825,24.3,16,Gholdengo,29.9
+2022-11,gen9anythinggoes,1500,8.8,20,Maushold,29.5
+2022-12,gen9anythinggoes,1500,9.1,21,Maushold,43.7
+2023-01,gen9anythinggoes,1500,8.8,26,Maushold,24.9
+2023-02,gen9anythinggoes,1500,10.7,27,Miraidon,21.4
+2023-03,gen9anythinggoes,1500,10.7,28,Miraidon,25.8
+2023-04,gen9anythinggoes,1500,12.9,25,Miraidon,32.1
+2023-05,gen9anythinggoes,1500,11.7,27,Miraidon,31.4
+2023-06,gen9anythinggoes,1500,7.3,34,Calyrex-Shadow,29.1
+2023-07,gen9anythinggoes,1500,7.9,34,Calyrex-Shadow,31.1
+2023-08,gen9anythinggoes,1500,8.2,33,Calyrex-Shadow,33.7
+2023-09,gen9anythinggoes,1500,8.5,40,Calyrex-Shadow,30.1
+2023-10,gen9anythinggoes,1500,9.4,39,Calyrex-Shadow,30.8
+2023-11,gen9anythinggoes,1500,9.0,37,Calyrex-Shadow,33.4
+2023-12,gen9anythinggoes,1500,8.2,42,Calyrex-Shadow,32.4
+2024-01,gen9anythinggoes,1500,8.0,45,Calyrex-Shadow,30.7
+2024-02,gen9anythinggoes,1500,7.4,43,Calyrex-Shadow,32.8
+2024-03,gen9anythinggoes,1500,7.4,43,Calyrex-Shadow,31.7
+2024-04,gen9anythinggoes,1500,6.8,41,Calyrex-Shadow,33.1
+2024-05,gen9anythinggoes,1500,5.9,39,Calyrex-Shadow,35.2
+2024-06,gen9anythinggoes,1500,6.4,38,Calyrex-Shadow,35.5
+2024-07,gen9anythinggoes,1500,5.7,39,Calyrex-Shadow,34.9
+2024-08,gen9anythinggoes,1500,6.6,42,Calyrex-Shadow,33.6
+2024-09,gen9anythinggoes,1500,7.2,41,Calyrex-Shadow,32.6
+2024-10,gen9anythinggoes,1500,7.0,42,Calyrex-Shadow,33.0
+2024-11,gen9anythinggoes,1500,6.8,39,Calyrex-Shadow,33.1
+2024-12,gen9anythinggoes,1500,6.6,39,Calyrex-Shadow,33.2
+2025-01,gen9anythinggoes,1500,6.0,38,Calyrex-Shadow,33.3
+2025-02,gen9anythinggoes,1500,6.7,39,Calyrex-Shadow,34.3
+2025-03,gen9anythinggoes,1500,7.5,41,Calyrex-Shadow,31.3
+2025-04,gen9anythinggoes,1500,6.5,37,Calyrex-Shadow,33.1
+2025-05,gen9anythinggoes,1500,6.6,38,Calyrex-Shadow,33.6
+2025-06,gen9anythinggoes,1500,6.9,39,Calyrex-Shadow,32.6
+2025-07,gen9anythinggoes,1500,6.3,37,Calyrex-Shadow,34.8
+2025-08,gen9anythinggoes,1500,6.9,36,Calyrex-Shadow,35.6
+2025-09,gen9anythinggoes,1500,6.1,36,Calyrex-Shadow,34.8
+2025-10,gen9anythinggoes,1500,6.2,26,Calyrex-Shadow,41.5
+2025-11,gen9anythinggoes,1500,6.4,34,Calyrex-Shadow,37.1
+2025-12,gen9anythinggoes,1500,6.7,36,Calyrex-Shadow,34.6
+2026-01,gen9anythinggoes,1500,6.7,36,Calyrex-Shadow,34.7
+2026-02,gen9anythinggoes,1500,6.6,33,Calyrex-Shadow,36.7
+2026-03,gen9anythinggoes,1500,7.3,35,Calyrex-Shadow,35.4
+2026-04,gen9anythinggoes,1500,7.6,34,Calyrex-Shadow,35.3
+2026-05,gen9anythinggoes,1500,7.8,34,Calyrex-Shadow,35.9
+2026-06,gen9anythinggoes,1500,7.4,27,Calyrex-Shadow,41.5
+2026-07,gen9anythinggoes,1500,7.8,32,Calyrex-Shadow,37.1
+2026-08,gen9anythinggoes,1500,8.3,31,Calyrex-Shadow,38.8
+2026-09,gen9anythinggoes,1500,9.1,34,Calyrex-Shadow,34.2
+2026-10,gen9anythinggoes,1500,9.6,32,Calyrex-Shadow,34.9
+2026-11,gen9anythinggoes,1500,8.4,33,Calyrex-Shadow,36.3
+2022-11,gen9anythinggoes,1630,9.9,13,Miraidon,63.3
+2022-12,gen9anythinggoes,1630,9.1,15,Miraidon,49.2
+2023-01,gen9anythinggoes,1630,10.3,17,Miraidon,42.1
+2023-02,gen9anythinggoes,1630,12.4,17,Miraidon,47.7
+2023-03,gen9anythinggoes,1630,10.0,18,Miraidon,50.3
+2023-04,gen9anythinggoes,1630,15.5,14,Miraidon,55.8
+2023-05,gen9anythinggoes,1630,12.8,17,Miraidon,53.9
+2023-06,gen9anythinggoes,1630,6.6,15,Calyrex-Shadow,52.0
+2023-07,gen9anythinggoes,1630,6.8,15,Calyrex-Shadow,54.7
+2023-08,gen9anythinggoes,1630,7.2,14,Calyrex-Shadow,58.8
+2023-09,gen9anythinggoes,1630,8.2,18,Calyrex-Shadow,53.7
+2023-10,gen9anythinggoes,1630,8.2,17,Calyrex-Shadow,55.2
+2023-11,gen9anythinggoes,1630,7.3,15,Calyrex-Shadow,57.6
+2023-12,gen9anythinggoes,1630,6.2,17,Calyrex-Shadow,55.2
+2024-01,gen9anythinggoes,1630,6.8,18,Calyrex-Shadow,53.7
+2024-02,gen9anythinggoes,1630,6.5,14,Calyrex-Shadow,57.0
+2024-03,gen9anythinggoes,1630,6.1,14,Calyrex-Shadow,56.3
+2024-04,gen9anythinggoes,1630,5.2,13,Calyrex-Shadow,57.2
+2024-05,gen9anythinggoes,1630,5.5,12,Calyrex-Shadow,61.8
+2024-06,gen9anythinggoes,1630,5.8,12,Calyrex-Shadow,60.8
+2024-07,gen9anythinggoes,1630,4.5,13,Calyrex-Shadow,59.0
+2024-08,gen9anythinggoes,1630,5.7,13,Calyrex-Shadow,58.2
+2024-09,gen9anythinggoes,1630,5.7,14,Calyrex-Shadow,56.1
+2024-10,gen9anythinggoes,1630,5.3,13,Calyrex-Shadow,57.8
+2024-11,gen9anythinggoes,1630,5.4,13,Calyrex-Shadow,54.1
+2024-12,gen9anythinggoes,1630,5.0,13,Calyrex-Shadow,55.9
+2025-01,gen9anythinggoes,1630,4.8,12,Calyrex-Shadow,54.6
+2025-02,gen9anythinggoes,1630,5.1,11,Calyrex-Shadow,58.0
+2025-03,gen9anythinggoes,1630,6.6,14,Calyrex-Shadow,52.9
+2025-04,gen9anythinggoes,1630,5.7,13,Calyrex-Shadow,53.8
+2025-05,gen9anythinggoes,1630,5.5,14,Calyrex-Shadow,50.7
+2025-06,gen9anythinggoes,1630,7.7,15,Calyrex-Shadow,51.0
+2025-07,gen9anythinggoes,1630,6.3,14,Calyrex-Shadow,53.7
+2025-08,gen9anythinggoes,1630,7.0,13,Calyrex-Shadow,55.5
+2025-09,gen9anythinggoes,1630,6.1,14,Calyrex-Shadow,54.1
+2025-10,gen9anythinggoes,1630,6.5,12,Calyrex-Shadow,57.1
+2025-11,gen9anythinggoes,1630,6.6,12,Calyrex-Shadow,58.9
+2025-12,gen9anythinggoes,1630,6.6,13,Calyrex-Shadow,54.7
+2026-01,gen9anythinggoes,1630,5.8,13,Calyrex-Shadow,54.1
+2026-02,gen9anythinggoes,1630,6.6,12,Calyrex-Shadow,55.7
+2026-03,gen9anythinggoes,1630,6.1,12,Calyrex-Shadow,56.9
+2026-04,gen9anythinggoes,1630,6.2,12,Calyrex-Shadow,57.1
+2026-05,gen9anythinggoes,1630,7.1,13,Calyrex-Shadow,54.9
+2026-06,gen9anythinggoes,1630,6.8,11,Calyrex-Shadow,58.0
+2026-07,gen9anythinggoes,1630,7.1,13,Calyrex-Shadow,55.2
+2026-08,gen9anythinggoes,1630,7.9,12,Calyrex-Shadow,58.9
+2026-09,gen9anythinggoes,1630,8.4,15,Calyrex-Shadow,51.8
+2026-10,gen9anythinggoes,1630,8.4,14,Calyrex-Shadow,50.7
+2026-11,gen9anythinggoes,1630,7.8,14,Calyrex-Shadow,53.3
+2022-11,gen9anythinggoes,1760,8.0,10,Miraidon,75.0
+2022-12,gen9anythinggoes,1760,5.2,8,Miraidon,84.5
+2023-01,gen9anythinggoes,1760,7.8,9,Koraidon,69.8
+2023-02,gen9anythinggoes,1760,11.3,10,Miraidon,64.1
+2023-03,gen9anythinggoes,1760,8.0,9,Miraidon,69.1
+2023-04,gen9anythinggoes,1760,16.1,8,Miraidon,73.4
+2023-05,gen9anythinggoes,1760,11.1,9,Miraidon,72.9
+2023-06,gen9anythinggoes,1760,4.1,7,Arceus,73.8
+2023-07,gen9anythinggoes,1760,3.1,7,Calyrex-Shadow,72.4
+2023-08,gen9anythinggoes,1760,4.7,6,Calyrex-Shadow,77.4
+2023-09,gen9anythinggoes,1760,4.1,7,Calyrex-Shadow,74.2
+2023-10,gen9anythinggoes,1760,4.7,6,Calyrex-Shadow,75.6
+2023-11,gen9anythinggoes,1760,4.5,7,Calyrex-Shadow,73.8
+2023-12,gen9anythinggoes,1760,4.6,8,Calyrex-Shadow,67.0
+2024-01,gen9anythinggoes,1760,4.1,8,Calyrex-Shadow,67.4
+2024-02,gen9anythinggoes,1760,3.2,7,Calyrex-Shadow,68.3
+2024-03,gen9anythinggoes,1760,2.9,6,Calyrex-Shadow,70.8
+2024-04,gen9anythinggoes,1760,2.5,7,Calyrex-Shadow,67.2
+2024-05,gen9anythinggoes,1760,3.6,6,Calyrex-Shadow,76.1
+2024-06,gen9anythinggoes,1760,3.1,6,Calyrex-Shadow,73.1
+2024-07,gen9anythinggoes,1760,2.8,6,Calyrex-Shadow,73.6
+2024-08,gen9anythinggoes,1760,2.9,6,Calyrex-Shadow,74.6
+2024-09,gen9anythinggoes,1760,3.6,7,Calyrex-Shadow,70.6
+2024-10,gen9anythinggoes,1760,2.9,7,Koraidon,71.9
+2024-11,gen9anythinggoes,1760,3.3,7,Calyrex-Shadow,63.9
+2024-12,gen9anythinggoes,1760,2.6,7,Calyrex-Shadow,66.8
+2025-01,gen9anythinggoes,1760,3.3,7,Calyrex-Shadow,61.7
+2025-02,gen9anythinggoes,1760,3.5,7,Calyrex-Shadow,66.8
+2025-03,gen9anythinggoes,1760,5.8,7,Calyrex-Shadow,63.4
+2025-04,gen9anythinggoes,1760,4.3,7,Calyrex-Shadow,64.4
+2025-05,gen9anythinggoes,1760,4.3,8,Calyrex-Shadow,58.3
+2025-06,gen9anythinggoes,1760,7.5,8,Calyrex-Shadow,59.4
+2025-07,gen9anythinggoes,1760,5.4,8,Calyrex-Shadow,63.8
+2025-08,gen9anythinggoes,1760,7.8,8,Calyrex-Shadow,65.2
+2025-09,gen9anythinggoes,1760,6.5,9,Calyrex-Shadow,59.5
+2025-10,gen9anythinggoes,1760,7.0,9,Calyrex-Shadow,57.5
+2025-11,gen9anythinggoes,1760,7.5,8,Calyrex-Shadow,65.7
+2025-12,gen9anythinggoes,1760,8.0,9,Calyrex-Shadow,59.9
+2026-01,gen9anythinggoes,1760,5.7,8,Calyrex-Shadow,61.6
+2026-02,gen9anythinggoes,1760,5.5,9,Calyrex-Shadow,57.2
+2026-03,gen9anythinggoes,1760,4.7,9,Calyrex-Shadow,60.7
+2026-04,gen9anythinggoes,1760,5.8,8,Calyrex-Shadow,65.7
+2026-05,gen9anythinggoes,1760,8.3,9,Calyrex-Shadow,62.9
+2026-06,gen9anythinggoes,1760,8.1,9,Calyrex-Shadow,61.1
+2026-07,gen9anythinggoes,1760,8.4,10,Calyrex-Shadow,59.4
+2026-08,gen9anythinggoes,1760,8.6,9,Calyrex-Shadow,64.4
+2026-09,gen9anythinggoes,1760,10.0,9,Calyrex-Shadow,60.2
+2026-10,gen9anythinggoes,1760,8.7,9,Calyrex-Shadow,61.7
+2026-11,gen9anythinggoes,1760,8.7,9,Calyrex-Shadow,61.7
