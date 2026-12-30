@@ -12,6 +12,8 @@ Maths questions inspired by competitive Pokémon, with proofs. August Norman and
 
 There are also some [charts of what happened when Chien-Pao was banned](charts/) from Gen 9 OU, made from Smogon's public stats. Those are data, not proofs.
 
+There is also a [comparison of skill in chess and VGC](charts/chess-vs-vgc/). August guessed that one game of chess is worth a best of three in VGC. The data suggests chess is worth a bit more, but it compares two groups of players as well as two games, so it doesn't settle the question.
+
 ## A little more detail
 
 **Fragile metagames.** Banning the *least* used viable Pokémon is safe once a metagame is big enough, if all you count is viable teams. Banning a *most* used one can do almost anything: two Pokémon can be tied for the top spot, where banning one leaves a single viable team and banning the other leaves hundreds. What matters is what a Pokémon was holding back, and usage does not show that. A ban can also add viable teams and still make one Pokémon mandatory.
